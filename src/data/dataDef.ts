@@ -1,7 +1,8 @@
 import {StaticImageData} from 'next/image';
-import {FC, ForwardRefExoticComponent, SVGProps} from 'react';
+import {FC, ForwardRefExoticComponent, type ReactNode, SVGProps} from 'react';
 
 import {IconProps} from '../components/Icon/Icon';
+import {type Locale} from '../i18n/types';
 
 export interface HomepageMeta {
   title: string;
@@ -18,18 +19,16 @@ export interface HomepageMeta {
 }
 
 /**
- * Hero section
+ * Hero section（文案在 i18n；此处仅存资源与链接）
  */
 export interface Hero {
-  imageSrc: string;
-  name: string;
-  description: JSX.Element;
   actions: HeroActionItem[];
+  imageSrc: string;
 }
 
 interface HeroActionItem {
-  href: string;
-  text: string;
+  actionKey: 'contact' | 'resume';
+  href: string | Record<Locale, string>;
   primary?: boolean;
   Icon?: ForwardRefExoticComponent<Omit<SVGProps<SVGSVGElement>, 'ref'>>;
 }
@@ -64,8 +63,6 @@ export interface Stat {
 
 export interface Skill {
   name: string;
-  level: number;
-  max?: number;
 }
 
 export interface SkillGroup {
@@ -76,21 +73,36 @@ export interface SkillGroup {
 /**
  * Portfolio section
  */
-export interface PortfolioItem {
+export type PortfolioCategory = 'projects' | 'research' | 'algorithms';
+
+export type PortfolioItemId = 'snowball' | 'dungeon' | 'yuanyuting' | 'leetcode' | 'pawpularity' | 'bias';
+
+export type PortfolioLinkType = 'source' | 'website' | 'paper' | 'profile';
+
+export interface PortfolioAsset {
+  category: PortfolioCategory;
+  id: PortfolioItemId;
+  image: string;
+  imagePosition?: string;
+  kind: PortfolioLinkType;
+  tags: string[];
+  url: string;
+}
+
+export interface PortfolioItem extends PortfolioAsset {
   title: string;
   description: string;
-  url: string;
-  image: string | StaticImageData;
+  role: string;
 }
 
 /**
  * Resume section
  */
 export interface TimelineItem {
+  content: ReactNode;
   date: string;
   location: string;
   title: string;
-  content: JSX.Element;
 }
 
 /**
@@ -104,6 +116,7 @@ export interface TestimonialSection {
 export interface Testimonial {
   image?: string;
   name: string;
+  role?: string;
   text: string;
 }
 
@@ -145,7 +158,8 @@ export interface ContactValue {
  * Social items
  */
 export interface Social {
-  label: string;
   Icon: FC<IconProps>;
   href: string;
+  /** 与 `messages.social` 中的键一致，用于无障碍标签 */
+  id: string;
 }
