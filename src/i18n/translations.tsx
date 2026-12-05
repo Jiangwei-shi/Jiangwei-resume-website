@@ -88,9 +88,7 @@ function expAmexZh(): ReactNode {
       <br />• 通过 <b>MySQL 索引优化、查询调优与 Redis 缓存</b> 降低延迟并提升系统吞吐量。
       <br />• 实现基于 <b>Kafka</b> 的事件驱动架构，解耦服务并提升系统的可扩展性与容错能力。
       <br />• 使用 <b>Redis 分布式锁与乐观锁</b> 保障高并发场景下的数据一致性。
-      <br />• 构建企业级系统（<b>WMS / 交易抽象</b>），对复杂业务流程进行建模。
       <br />• 使用 <b>Docker</b> 将服务部署至 <b>AWS EC2</b>，并集成 <b>S3</b> 实现安全存储。
-      <br />• 将库存抽象为余额模型，设计类金融系统，支持借记、贷记与转账操作。
       <br />
     </p>
   );
@@ -107,11 +105,7 @@ function expAmexEn(): ReactNode {
       scalability and fault tolerance.
       <br />• Ensured data consistency under high concurrency using{' '}
       <b>Redis distributed locks and optimistic locking</b>.
-      <br />• Built enterprise-grade systems (<b>WMS / transaction abstraction</b>) and modeled complex business
-      workflows.
       <br />• Deployed services on <b>AWS EC2</b> with <b>Docker</b> and integrated <b>S3</b> for secure storage.
-      <br />• Designed financial-like systems by abstracting inventory into balance models, supporting debit, credit,
-      and transfer operations.
       <br />
     </p>
   );
@@ -178,7 +172,7 @@ const zh: Messages = {
       {label: '供职', text: 'Visteon'},
     ],
     description:
-      '目前在 Visteon 担任高级 DevOps 工程师，负责基于 agosense 的跨企业 Jira 集成与 CI/CD 流程。此前在 American Express 从事后端开发，使用 Spring Boot、MySQL、Redis 和 Kafka 构建分布式服务。此外，我负责 True Luxe AF 的整体项目架构，并参与 Luxe AF WMS 的库存模型设计。',
+      '目前在 Visteon 担任高级 DevOps 工程师，负责基于 agosense 的跨企业 Jira 集成与 CI/CD 流程。此前在 American Express 从事后端开发，使用 Spring Boot、MySQL、Redis 和 Kafka 构建分布式服务。',
     heading: '关于我',
   },
   common: {
@@ -240,7 +234,7 @@ const zh: Messages = {
         {bold: true, text: 'Java / Spring Boot'},
         {text: ' 服务、'},
         {bold: true, text: 'CI/CD'},
-        {text: '、跨企业 Jira 集成，以及电商架构与 WMS 库存建模。工作之外，我喜欢独立开发和滑雪，也喜欢把日常灵感做成实用的产品。'},
+        {text: ' 和跨企业 Jira 集成。工作之外，我喜欢独立开发和滑雪，也喜欢把日常灵感做成实用的产品。'},
       ],
     ],
   },
@@ -265,7 +259,7 @@ const zh: Messages = {
       source: '查看 GitHub',
       website: '访问网站',
     },
-    description: '从商业系统、独立网站到游戏开发、机器学习研究与算法实践。',
+    description: '独立网站、游戏开发、机器学习研究与算法实践。',
     filters: {all: '全部', algorithms: '算法', projects: '项目', research: '研究'},
     heading: '项目与研究',
     items: {
@@ -419,7 +413,7 @@ const en: Messages = {
       {label: 'Employment', text: 'Visteon'},
     ],
     description:
-      'I am a Senior DevOps Engineer at Visteon, working on agosense-based B2B Jira integrations and CI/CD workflows. Previously, I built distributed backend services at American Express using Spring Boot, MySQL, Redis, and Kafka. I also lead the project architecture for True Luxe AF and contribute to inventory model design for the Luxe AF warehouse management system.',
+      'I am a Senior DevOps Engineer at Visteon, working on agosense-based B2B Jira integrations and CI/CD workflows. Previously, I built distributed backend services at American Express using Spring Boot, MySQL, Redis, and Kafka.',
     heading: 'About me',
   },
   common: {
@@ -485,7 +479,7 @@ const en: Messages = {
         {text: ' services, '},
         {bold: true, text: 'CI/CD'},
         {
-          text: ', cross-company Jira integrations, e-commerce architecture, and WMS inventory modeling. Outside work, I enjoy building personal projects, skiing, and turning everyday ideas into useful products.',
+          text: ', and cross-company Jira integrations. Outside work, I enjoy building personal projects, skiing, and turning everyday ideas into useful products.',
         },
       ],
     ],
@@ -512,7 +506,7 @@ const en: Messages = {
       source: 'View GitHub',
       website: 'Visit website',
     },
-    description: 'Business systems, personal websites, games, machine learning research, and algorithm practice.',
+    description: 'Personal websites, games, machine learning research, and algorithm practice.',
     filters: {all: 'All work', algorithms: 'Algorithms', projects: 'Projects', research: 'Research'},
     heading: 'Selected Work & Research',
     items: {
