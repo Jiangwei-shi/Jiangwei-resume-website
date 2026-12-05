@@ -55,22 +55,6 @@ export const aboutData = {
 export const portfolioAssets: PortfolioAsset[] = [
   {
     category: 'projects',
-    id: 'luxeaf',
-    image: '/assets/work/true-luxeaf.png',
-    kind: 'website',
-    tags: ['E-commerce', 'System Architecture'],
-    url: 'https://trueluxeaf.com/us',
-  },
-  {
-    category: 'projects',
-    id: 'wms',
-    image: '/assets/work/luxeaf-wms.png',
-    kind: 'website',
-    tags: ['WMS', 'Inventory Modeling'],
-    url: 'https://luxeafinv.com/login',
-  },
-  {
-    category: 'projects',
     id: 'yuanyuting',
     image: '/assets/work/yuanyuting.png',
     kind: 'website',

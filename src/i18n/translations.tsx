@@ -285,11 +285,6 @@ const zh: Messages = {
         role: '算法与问题求解',
         title: 'LeetCode — wuliangcc',
       },
-      luxeaf: {
-        description: '面向二手奢侈品交易的电商网站，负责整个项目的架构设计，连接商品展示与线上购物体验。',
-        role: '项目架构负责人',
-        title: 'True Luxe AF — 二手奢侈品商城',
-      },
       pawpularity: {
         description: '利用预训练 VGG16 提取宠物图像特征，对比多种回归方法，预测宠物照片的受欢迎程度。',
         role: '共同作者 · 东北大学',
@@ -300,11 +295,6 @@ const zh: Messages = {
           '基于 Unity 与 C# 开发的移动端跑酷游戏，控制雪球收集金币与雪花，躲避火焰和障碍，体验体积变化机制。',
         role: 'Unity 游戏开发',
         title: 'Snow-ball — 雪球跑酷',
-      },
-      wms: {
-        description: '为 Luxe AF 构建的仓储管理系统，参与库存模型设计，支持库存数据的组织与仓库业务管理。',
-        role: '库存模型设计',
-        title: 'Luxe AF — 仓储管理系统',
       },
       yuanyuting: {
         description: '独立开发的个人网站，用来记录我与女朋友的日常生活，珍藏共同经历的点滴与回忆。',
@@ -544,12 +534,6 @@ const en: Messages = {
         role: 'Algorithms & problem solving',
         title: 'LeetCode — wuliangcc',
       },
-      luxeaf: {
-        description:
-          'A pre-owned luxury marketplace. Responsible for the architecture of the entire project, connecting product discovery with the online shopping experience.',
-        role: 'Project architecture',
-        title: 'True Luxe AF — Luxury Resale',
-      },
       pawpularity: {
         description:
           'Extracted pet image features with pretrained VGG16 and compared regression methods to predict the popularity of pet photographs.',
@@ -561,12 +545,6 @@ const en: Messages = {
           'A Unity and C# mobile runner featuring coin collection, snowflakes that grow the snowball, and flames and obstacles to avoid.',
         role: 'Unity game development',
         title: 'Snow-ball Mobile Game',
-      },
-      wms: {
-        description:
-          'A warehouse management system for Luxe AF. Contributed to inventory model design to support inventory data organization and warehouse operations.',
-        role: 'Inventory model design',
-        title: 'Luxe AF — Warehouse Management',
       },
       yuanyuting: {
         description:

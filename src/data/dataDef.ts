@@ -75,7 +75,7 @@ export interface SkillGroup {
  */
 export type PortfolioCategory = 'projects' | 'research' | 'algorithms';
 
-export type PortfolioItemId = 'snowball' | 'dungeon' | 'yuanyuting' | 'wms' | 'luxeaf' | 'leetcode' | 'pawpularity' | 'bias';
+export type PortfolioItemId = 'snowball' | 'dungeon' | 'yuanyuting' | 'leetcode' | 'pawpularity' | 'bias';
 
 export type PortfolioLinkType = 'source' | 'website' | 'paper' | 'profile';
 
